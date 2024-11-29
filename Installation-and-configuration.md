@@ -42,7 +42,9 @@ print(get_random_secret_key())
 On Linux/MacOS:
 7. Open Docker Desktop then create docker compose using this command
 ```
+docker-compose down -v  
 docker-compose up --build
+
 ```
 
 
