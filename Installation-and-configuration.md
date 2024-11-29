@@ -21,7 +21,7 @@ python -m venv venv
     ```
     venv\Scripts\activate
     ```
-5. Create .env file
+5. Create .env file. You can copy content from sample.env to .env files
 ```
 New-Item .env -ItemType File
 ```
