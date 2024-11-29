@@ -25,7 +25,7 @@ python -m venv venv
 ```
 copy sample.env .env
 ```
-6. Set Up the Secret Key 
+6. Set Up the Secret Key (But this part is not necessary cause I try using what in sample.env is work too)
  - 6.1 open cmd then type "python"
 ```
 python
