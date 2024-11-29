@@ -21,9 +21,9 @@ python -m venv venv
     ```
     venv\Scripts\activate
     ```
-5. Create .env file. You can copy content from sample.env to .env files
+5. Create .env file that copy content from sample.env
 ```
-New-Item .env -ItemType File
+copy sample.env .env
 ```
 6. Set Up the Secret Key 
  - 6.1 open cmd then type "python"
