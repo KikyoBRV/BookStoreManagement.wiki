@@ -38,8 +38,8 @@ from django.core.management.utils import get_random_secret_key
 ```
 print(get_random_secret_key())
 ```
- - 6.4 Now you will get the secret key, copy it and replace value of "SECRET_KEY" in sample.env
-On Linux/MacOS:
+ - 6.4 Now you will get the secret key, copy it and replace value of "SECRET_KEY" in .env
+
 7. Open Docker Desktop then create docker compose using this command
 ```
 docker-compose down -v  
