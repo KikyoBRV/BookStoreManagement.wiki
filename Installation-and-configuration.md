@@ -46,6 +46,9 @@ docker-compose down -v
 docker-compose up --build
 
 ```
-
+8. Open your web browser and go to this
+```
+http://127.0.0.1:8000/
+```
 
 
